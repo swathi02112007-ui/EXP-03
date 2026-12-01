@@ -20,15 +20,27 @@ To develop a Railway Management System using UML diagrams to represent the struc
 
 ## USECASE DIAGRAM:
 
+<img width="1092" height="830" alt="image" src="https://github.com/user-attachments/assets/6ae84ec4-3fa7-40a8-96c3-dbe7c009fc96" />
+
 ## CLASS DIAGRAM:
+
+<img width="1078" height="658" alt="image" src="https://github.com/user-attachments/assets/9e75fbf1-b586-4d20-9ed3-c1292074eab1" />
 
 ## SEQUENCE DIAGRAM:
 
+<img width="1011" height="882" alt="image" src="https://github.com/user-attachments/assets/a90ab288-544c-42d9-b8c0-b7f89b5379a5" />
+
 ## ACTIVITY DIAGRAM:
+
+<img width="947" height="781" alt="image" src="https://github.com/user-attachments/assets/b2419b1d-aa43-4f99-a86a-e5e9ef14b5b8" />
 
 ## COMMUNNICATION DIAGRAM:
 
+<img width="827" height="522" alt="image" src="https://github.com/user-attachments/assets/0a4c9448-fd20-43d3-bebb-1d565b2970d6" />
+
 ## PACKAGE DIAGRAM:
+
+![Uploading image.png…]()
 
 # RESULT:
 
