@@ -40,7 +40,7 @@ To develop a Railway Management System using UML diagrams to represent the struc
 
 ## PACKAGE DIAGRAM:
 
-![Uploading image.png…]()
+<img width="827" height="522" alt="image" src="https://github.com/user-attachments/assets/36207447-ee79-455c-9819-9234d3ff6b03" />
 
 # RESULT:
 
